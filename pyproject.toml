@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-package"
+version = "0.1.0"
+description = "A simple package that does something cool"
+authors = [ 
+    {name = "Niels Jongsma", email = "niels.jongsma@icloud.com"},
+]
+dependencies = ["numpy", "pandas", "matplotlib"]
